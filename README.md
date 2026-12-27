@@ -48,17 +48,6 @@ I'm currently developing my skills in programming, web development, databases, a
 - Learning software engineering principles.
 - Working on personal and academic projects.
 
-### GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E)
-
----
-
-### Contact
-
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 
 ---
 
